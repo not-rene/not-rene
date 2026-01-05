@@ -30,6 +30,7 @@
 	  
 ## <p align="center"> Working on. . .</p>
 <p align="center"> <img width="666" height="119" alt="94ba2794e675af0df984fdff850958c5-removebg-preview" src="https://github.com/user-attachments/assets/ec0bf0d3-bcb3-4447-91e7-7c424a4b360e" />
+
 	
 ### <p align="center">- Sprout</p>
 </p>
@@ -37,6 +38,19 @@
 Educational game about finances.
 </p>
 
+
+### <p align="center">- StudyPal</p>
+</p>
+<p align="center">
+App with social aspects but revolves around homework. 
+</p>
+
+
+### <p align="center">- ByteBound</p>
+</p>
+<p align="center">
+regular game, not educational. 
+</p>
 
 ## <p align="center"> work in progress shhhh </p>
 
